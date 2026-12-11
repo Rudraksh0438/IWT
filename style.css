@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1120;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+body.light-mode {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+.navbar-custom {
+    background-color: #111827;
+    border-bottom: 2px solid #e11d48;
+}
+
+body.light-mode .navbar-custom {
+    background-color: #ffffff;
+}
+
+body.light-mode .navbar-custom .nav-link,
+body.light-mode .navbar-custom .navbar-brand {
+    color: #0f172a;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #111827 0%, #1e293b 60%, #4c0519 100%);
+    color: #ffffff;
+    padding: 80px 20px;
+}
+
+.card-box {
+    background-color: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 12px;
+    padding: 22px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card-box:hover {
+    transform: translateY(-4px);
+    border-color: #e11d48;
+}
+
+body.light-mode .card-box {
+    background-color: #ffffff;
+    border-color: #cbd5e1;
+    color: #0f172a;
+}
+
+.badge-accent {
+    background-color: #e11d48;
+    color: #ffffff;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    display: inline-block;
+}
+
+.footer-custom {
+    background-color: #111827;
+    color: #cbd5e1;
+    border-top: 1px solid #1f2937;
+    padding: 20px;
+    text-align: center;
+    margin-top: 60px;
+}
