@@ -11,19 +11,9 @@ body {
     line-height: 1.6;
 }
 
-body.light-mode {
-    background-color: #f1f5f9;
-    color: #0f172a;
-}
-
-body.light-mode .card-box {
-    background-color: #ffffff;
-    border-color: #cbd5e1;
-    color: #0f172a;
-}
-
-body.light-mode .card-box *:not(code):not(pre):not(span.badge) {
-    color: #0f172a;
+.navbar-custom {
+    background-color: #111827;
+    border-bottom: 2px solid #e11d48;
 }
 
 .hero-banner {
@@ -34,6 +24,7 @@ body.light-mode .card-box *:not(code):not(pre):not(span.badge) {
 
 .card-box {
     background-color: #111827;
+    color: #f8fafc;
     border: 1px solid #1f2937;
     border-radius: 12px;
     padding: 22px;
@@ -43,12 +34,6 @@ body.light-mode .card-box *:not(code):not(pre):not(span.badge) {
 .card-box:hover {
     transform: translateY(-4px);
     border-color: #e11d48;
-}
-
-body.light-mode .card-box {
-    background-color: #ffffff;
-    border-color: #cbd5e1;
-    color: #0f172a;
 }
 
 .badge-accent {
@@ -67,4 +52,38 @@ body.light-mode .card-box {
     padding: 20px;
     text-align: center;
     margin-top: 60px;
+}
+
+/* Light Mode Rules */
+body.light-mode {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+body.light-mode .card-box {
+    background-color: #ffffff;
+    color: #0f172a;
+    border-color: #cbd5e1;
+}
+
+body.light-mode .card-box:hover {
+    background-color: #ffffff;
+    color: #0f172a;
+    border-color: #e11d48;
+}
+
+body.light-mode .card-box *:not(code):not(pre):not(span.badge) {
+    color: #0f172a;
+}
+
+body.light-mode .btn-outline-light {
+    color: #0f172a;
+    border-color: #334155;
+    background-color: #ffffff;
+}
+
+body.light-mode .btn-outline-light:hover {
+    color: #ffffff;
+    background-color: #e11d48;
+    border-color: #e11d48;
 }
