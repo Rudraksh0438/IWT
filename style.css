@@ -16,35 +16,14 @@ body.light-mode {
     color: #0f172a;
 }
 
-body.light-mode .card-box,
-body.light-mode .card-box h1,
-body.light-mode .card-box h2,
-body.light-mode .card-box h3,
-body.light-mode .card-box h4,
-body.light-mode .card-box h5,
-body.light-mode .card-box p,
-body.light-mode .card-box li,
-body.light-mode .card-box label,
-body.light-mode .card-box strong {
+body.light-mode .card-box {
     background-color: #ffffff;
+    border-color: #cbd5e1;
     color: #0f172a;
-    opacity: 1;
 }
 
-body.light-mode .card-box p,
-body.light-mode .card-box li,
-body.light-mode .card-box label {
-    background-color: transparent;
-}
-
-body.light-mode .btn-outline-light {
+body.light-mode .card-box *:not(code):not(pre):not(span.badge) {
     color: #0f172a;
-    border-color: #0f172a;
-}
-
-body.light-mode .btn-outline-light:hover {
-    color: #ffffff;
-    background-color: #0f172a;
 }
 
 .hero-banner {
