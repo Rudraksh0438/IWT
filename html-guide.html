@@ -52,24 +52,27 @@
     </nav>
 
     <main class="container my-5">
-        <span class="badge-accent mb-2">Complete HTML5 Reference</span>
+        <span class="badge-accent mb-2">Complete HTML5 Reference (13 Topics)</span>
         <h1 class="fw-bold mb-2">HTML5 Complete Guide: Theory, Code &amp; Output</h1>
-        <p class="mb-4">All-in-one HTML5 study module covering document setup, text &amp; semantic tags, lists, links &amp; images, tables, forms, audio/video/iframe, interactive tags, entities &amp; attributes, and SVG.</p>
+        <p class="mb-4">Comprehensive HTML5 reference with theory, runnable/visual code examples, browser outputs, and clear explanations.</p>
 
         <!-- Quick Topic Jump Bar -->
         <div class="card-box mb-5 topic-nav">
-            <strong>Jump to Topic (1-10):</strong>
+            <strong>Jump to Topic (1-13):</strong>
             <div class="d-flex flex-wrap gap-2 mt-2">
                 <a href="#t1" class="btn btn-sm btn-outline-light">1. Boilerplate &amp; Meta</a>
                 <a href="#t2" class="btn btn-sm btn-outline-light">2. Headings &amp; Text</a>
                 <a href="#t3" class="btn btn-sm btn-outline-light">3. Lists</a>
                 <a href="#t4" class="btn btn-sm btn-outline-light">4. Links &amp; Images</a>
                 <a href="#t5" class="btn btn-sm btn-outline-light">5. Tables</a>
-                <a href="#t6" class="btn btn-sm btn-outline-light">6. Forms &amp; Inputs</a>
+                <a href="#t6" class="btn btn-sm btn-outline-light">6. Basic Forms</a>
                 <a href="#t7" class="btn btn-sm btn-outline-light">7. Audio, Video &amp; Iframe</a>
                 <a href="#t8" class="btn btn-sm btn-outline-light">8. Figure, Details &amp; Progress</a>
                 <a href="#t9" class="btn btn-sm btn-outline-light">9. Entities &amp; Global Attrs</a>
-                <a href="#t10" class="btn btn-sm btn-outline-light">10. SVG Vector Graphics</a>
+                <a href="#t10" class="btn btn-sm btn-outline-light">10. SVG Graphics</a>
+                <a href="#t11" class="btn btn-sm btn-outline-light">11. Fieldset, Radio &amp; Checkbox</a>
+                <a href="#t12" class="btn btn-sm btn-outline-light">12. Page Layout Semantics</a>
+                <a href="#t13" class="btn btn-sm btn-outline-light">13. HTML5 Canvas</a>
             </div>
         </div>
 
@@ -82,7 +85,7 @@
             <div class="theory-box mb-4">
                 <h5 class="fw-bold">Theory</h5>
                 <p class="mb-0">
-                    <code>&lt;!DOCTYPE html&gt;</code> tells the browser to render the page in HTML5 standards mode. The <code>&lt;html lang="en"&gt;</code> root wraps the page, <code>&lt;head&gt;</code> stores metadata and title, and <code>&lt;body&gt;</code> contains visible content.
+                    <code>&lt;!DOCTYPE html&gt;</code> instructs browsers to render in HTML5 standards mode. <code>&lt;html lang="en"&gt;</code> wraps the document, <code>&lt;head&gt;</code> stores metadata and title, and <code>&lt;body&gt;</code> contains visible page elements.
                 </p>
             </div>
             <div class="row g-4 mb-4">
@@ -111,9 +114,9 @@
             <div>
                 <h5 class="fw-bold">Explanation</h5>
                 <ul class="explain-list mb-0">
-                    <li><code>&lt;meta charset="UTF-8"&gt;</code> supports UTF-8 characters cleanly across browsers.</li>
-                    <li><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code> enables responsive mobile scaling.</li>
-                    <li><code>&lt;title&gt;</code> defines the browser tab text and page title.</li>
+                    <li><code>&lt;meta charset="UTF-8"&gt;</code> ensures proper rendering of Unicode characters.</li>
+                    <li><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code> supports responsive mobile viewports.</li>
+                    <li><code>&lt;title&gt;</code> sets the browser tab heading.</li>
                 </ul>
             </div>
         </article>
@@ -127,7 +130,7 @@
             <div class="theory-box mb-4">
                 <h5 class="fw-bold">Theory</h5>
                 <p class="mb-0">
-                    Headings <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> structure sections from highest to lowest importance. Inline and block tags like <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;sub&gt;</code>, <code>&lt;sup&gt;</code>, <code>&lt;mark&gt;</code>, and <code>&lt;blockquote&gt;</code> convey meaning alongside presentation.
+                    Headings <code>&lt;h1&gt;</code> through <code>&lt;h6&gt;</code> organize content hierarchy. Formatting elements like <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;sub&gt;</code>, <code>&lt;sup&gt;</code>, <code>&lt;mark&gt;</code>, and <code>&lt;blockquote&gt;</code> communicate meaning and emphasis.
                 </p>
             </div>
             <div class="row g-4 mb-4">
@@ -153,9 +156,9 @@
             <div>
                 <h5 class="fw-bold">Explanation</h5>
                 <ul class="explain-list mb-0">
-                    <li><code>&lt;h1&gt;</code> marks the main heading; <code>&lt;strong&gt;</code> and <code>&lt;em&gt;</code> add semantic importance and emphasis.</li>
-                    <li><code>&lt;sub&gt;</code> and <code>&lt;sup&gt;</code> lower or raise text for subscripts and exponents.</li>
-                    <li><code>&lt;mark&gt;</code> highlights text, while <code>&lt;blockquote&gt;</code> marks a quoted block.</li>
+                    <li><code>&lt;h1&gt;</code> defines the primary heading; <code>&lt;strong&gt;</code> and <code>&lt;em&gt;</code> express importance and emphasis.</li>
+                    <li><code>&lt;sub&gt;</code> and <code>&lt;sup&gt;</code> format subscripts and superscripts; <code>&lt;mark&gt;</code> highlights text.</li>
+                    <li><code>&lt;blockquote&gt;</code> wraps longer quoted text.</li>
                 </ul>
             </div>
         </article>
@@ -169,7 +172,7 @@
             <div class="theory-box mb-4">
                 <h5 class="fw-bold">Theory</h5>
                 <p class="mb-0">
-                    HTML provides <code>&lt;ol&gt;</code> for ordered (numbered) lists, <code>&lt;ul&gt;</code> for unordered (bulleted) lists, and <code>&lt;dl&gt;</code> with <code>&lt;dt&gt;</code> (term) and <code>&lt;dd&gt;</code> (description) for definition-style pairs.
+                    <code>&lt;ol&gt;</code> creates ordered (numbered) lists, <code>&lt;ul&gt;</code> creates unordered (bulleted) lists, and <code>&lt;dl&gt;</code> pairs terms (<code>&lt;dt&gt;</code>) with descriptions (<code>&lt;dd&gt;</code>).
                 </p>
             </div>
             <div class="row g-4 mb-4">
@@ -209,9 +212,9 @@
             <div>
                 <h5 class="fw-bold">Explanation</h5>
                 <ul class="explain-list mb-0">
-                    <li><code>&lt;ol&gt;</code> numbers items sequentially; <code>&lt;ul&gt;</code> displays bullet points.</li>
-                    <li><code>&lt;li&gt;</code> defines each list item inside <code>&lt;ol&gt;</code> or <code>&lt;ul&gt;</code>.</li>
-                    <li><code>&lt;dl&gt;</code> pairs terms (<code>&lt;dt&gt;</code>) with explanations (<code>&lt;dd&gt;</code>).</li>
+                    <li><code>&lt;ol&gt;</code> orders items sequentially; <code>&lt;ul&gt;</code> uses bullet symbols.</li>
+                    <li><code>&lt;li&gt;</code> defines each item inside ordered or unordered lists.</li>
+                    <li><code>&lt;dl&gt;</code> organizes <code>&lt;dt&gt;</code>/<code>&lt;dd&gt;</code> key-description pairs.</li>
                 </ul>
             </div>
         </article>
@@ -225,7 +228,7 @@
             <div class="theory-box mb-4">
                 <h5 class="fw-bold">Theory</h5>
                 <p class="mb-0">
-                    Hyperlinks use <code>&lt;a href="..."&gt;</code> to navigate to URLs, pages, or page anchors. Images use the void element <code>&lt;img src="..." alt="..."&gt;</code>, where <code>alt</code> provides accessible fallback text.
+                    <code>&lt;a href="..."&gt;</code> links to pages, URLs, or anchors. <code>&lt;img src="..." alt="..."&gt;</code> embeds images as a void tag with accessible <code>alt</code> text.
                 </p>
             </div>
             <div class="row g-4 mb-4">
@@ -250,9 +253,8 @@
             <div>
                 <h5 class="fw-bold">Explanation</h5>
                 <ul class="explain-list mb-0">
-                    <li><code>href</code> sets the link target; <code>target="_blank"</code> opens it in a new tab with <code>rel="noopener"</code>.</li>
-                    <li><code>&lt;img&gt;</code> does not need a closing tag and uses <code>src</code> for the file path.</li>
-                    <li><code>alt</code> improves accessibility and appears when an image cannot load.</li>
+                    <li><code>href</code> sets the target URL; <code>target="_blank"</code> with <code>rel="noopener"</code> opens safely in a new tab.</li>
+                    <li><code>&lt;img&gt;</code> is self-closing (no end tag) and uses <code>src</code> and <code>alt</code>.</li>
                 </ul>
             </div>
         </article>
@@ -266,7 +268,7 @@
             <div class="theory-box mb-4">
                 <h5 class="fw-bold">Theory</h5>
                 <p class="mb-0">
-                    Tables represent two-dimensional data using <code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tr&gt;</code> (row), <code>&lt;th&gt;</code> (header cell), and <code>&lt;td&gt;</code> (data cell). Use <code>colspan</code> and <code>rowspan</code> when cells span across multiple columns or rows.
+                    Tables organize rows and columns using <code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, and <code>&lt;td&gt;</code>. <code>colspan</code> and <code>rowspan</code> merge cells across columns or rows.
                 </p>
             </div>
             <div class="row g-4 mb-4">
@@ -298,13 +300,13 @@
             <div>
                 <h5 class="fw-bold">Explanation</h5>
                 <ul class="explain-list mb-0">
-                    <li><code>&lt;thead&gt;</code> and <code>&lt;tbody&gt;</code> separate table headers from body rows.</li>
-                    <li><code>&lt;tr&gt;</code> creates a row; <code>&lt;th&gt;</code> marks column/row headers; <code>&lt;td&gt;</code> holds cell data.</li>
+                    <li><code>&lt;thead&gt;</code> and <code>&lt;tbody&gt;</code> separate table header rows from body rows.</li>
+                    <li><code>&lt;tr&gt;</code> creates a row; <code>&lt;th&gt;</code> marks headers; <code>&lt;td&gt;</code> stores data cells.</li>
                 </ul>
             </div>
         </article>
 
-        <!-- 6. Forms -->
+        <!-- 6. Basic Forms -->
         <article id="t6" class="card-box mb-5">
             <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
                 <h2 class="fw-bold mb-0">6. HTML Forms, Input Types &amp; Validation</h2>
@@ -313,7 +315,7 @@
             <div class="theory-box mb-4">
                 <h5 class="fw-bold">Theory</h5>
                 <p class="mb-0">
-                    Forms use <code>&lt;form&gt;</code> to gather user input via <code>&lt;label&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;select&gt;</code>, <code>&lt;textarea&gt;</code>, and <code>&lt;button&gt;</code>. Native HTML5 attributes like <code>type="email"</code>, <code>placeholder</code>, and <code>required</code> validate input before submission.
+                    <code>&lt;form&gt;</code> groups input controls like <code>&lt;label&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;select&gt;</code>, <code>&lt;textarea&gt;</code>, and <code>&lt;button&gt;</code>. Attributes like <code>type="email"</code>, <code>placeholder</code>, and <code>required</code> enable built-in browser validation.
                 </p>
             </div>
             <div class="row g-4 mb-4">
@@ -355,8 +357,8 @@
             <div>
                 <h5 class="fw-bold">Explanation</h5>
                 <ul class="explain-list mb-0">
-                    <li>Linking <code>&lt;label for="..."&gt;</code> with <code>id="..."</code> improves accessibility and form usability.</li>
-                    <li><code>type="email"</code> and <code>required</code> prompt the user when format or required fields are missing.</li>
+                    <li>Matching <code>label for="..."</code> with input <code>id="..."</code> improves accessibility.</li>
+                    <li><code>type="email"</code> and <code>required</code> validate email format and non-empty submission.</li>
                 </ul>
             </div>
         </article>
@@ -370,7 +372,7 @@
             <div class="theory-box mb-4">
                 <h5 class="fw-bold">Theory</h5>
                 <p class="mb-0">
-                    HTML5 embeds sound and video natively using <code>&lt;audio controls&gt;</code> and <code>&lt;video controls&gt;</code> with <code>&lt;source&gt;</code> elements. An <code>&lt;iframe&gt;</code> embeds another HTML document or external frame inside the current page.
+                    <code>&lt;audio controls&gt;</code> and <code>&lt;video controls&gt;</code> embed media streams using <code>&lt;source&gt;</code> tags, while <code>&lt;iframe&gt;</code> embeds another document or external frame within the page.
                 </p>
             </div>
             <div class="row g-4 mb-4">
@@ -398,8 +400,8 @@
             <div>
                 <h5 class="fw-bold">Explanation</h5>
                 <ul class="explain-list mb-0">
-                    <li>The <code>controls</code> attribute displays play, pause, timeline, and volume controls.</li>
-                    <li><code>&lt;iframe&gt;</code> creates a nested browsing context; always include a descriptive <code>title</code> attribute.</li>
+                    <li><code>controls</code> provides built-in playback controls for audio and video.</li>
+                    <li><code>&lt;iframe&gt;</code> embeds a nested browsing context; include a <code>title</code> attribute for accessibility.</li>
                 </ul>
             </div>
         </article>
@@ -413,7 +415,7 @@
             <div class="theory-box mb-4">
                 <h5 class="fw-bold">Theory</h5>
                 <p class="mb-0">
-                    <code>&lt;figure&gt;</code> pairs media with a <code>&lt;figcaption&gt;</code>. <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> create an expandable disclosure widget without JavaScript, while <code>&lt;progress&gt;</code> shows task completion and <code>&lt;meter&gt;</code> shows a scalar measurement within a range.
+                    <code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code> caption media blocks. <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> create expandable sections natively, while <code>&lt;progress&gt;</code> tracks task completion and <code>&lt;meter&gt;</code> shows a value within a range.
                 </p>
             </div>
             <div class="row g-4 mb-4">
@@ -449,8 +451,8 @@
             <div>
                 <h5 class="fw-bold">Explanation</h5>
                 <ul class="explain-list mb-0">
-                    <li><code>&lt;details&gt;</code> toggles open/closed when the user clicks its <code>&lt;summary&gt;</code> label.</li>
-                    <li><code>&lt;progress&gt;</code> tracks progress toward completion; <code>&lt;meter&gt;</code> represents a known range value.</li>
+                    <li><code>&lt;details&gt;</code> expands or collapses when its <code>&lt;summary&gt;</code> is clicked.</li>
+                    <li><code>&lt;progress&gt;</code> displays task progress; <code>&lt;meter&gt;</code> represents a bounded scale measurement.</li>
                 </ul>
             </div>
         </article>
@@ -464,7 +466,7 @@
             <div class="theory-box mb-4">
                 <h5 class="fw-bold">Theory</h5>
                 <p class="mb-0">
-                    Character entities like <code>&amp;lt;</code> (<code>&lt;</code>), <code>&amp;gt;</code> (<code>&gt;</code>), <code>&amp;amp;</code> (<code>&amp;</code>), and <code>&amp;copy;</code> (<code>&copy;</code>) display reserved or special characters safely. Global attributes such as <code>id</code>, <code>class</code>, <code>title</code>, <code>hidden</code>, and <code>data-*</code> work across HTML elements.
+                    Character entities like <code>&amp;lt;</code>, <code>&amp;gt;</code>, <code>&amp;amp;</code>, and <code>&amp;copy;</code> render reserved or special symbols as literal characters. Global attributes like <code>id</code>, <code>class</code>, <code>title</code>, <code>hidden</code>, and <code>data-*</code> apply across elements.
                 </p>
             </div>
             <div class="row g-4 mb-4">
@@ -486,14 +488,14 @@
             <div>
                 <h5 class="fw-bold">Explanation</h5>
                 <ul class="explain-list mb-0">
-                    <li><code>&amp;lt;</code> and <code>&amp;gt;</code> print literal angle brackets instead of starting a new HTML tag.</li>
-                    <li><code>title</code> shows a hover tooltip, and <code>data-*</code> stores custom data attributes for scripts.</li>
+                    <li><code>&amp;lt;</code> and <code>&amp;gt;</code> display <code>&lt;</code> and <code>&gt;</code> without starting a tag.</li>
+                    <li><code>title</code> shows tooltip text on hover; <code>data-*</code> stores custom attributes.</li>
                 </ul>
             </div>
         </article>
 
         <!-- 10. SVG Vector Graphics -->
-        <article id="t10" class="card-box">
+        <article id="t10" class="card-box mb-5">
             <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
                 <h2 class="fw-bold mb-0">10. Inline &lt;svg&gt; Vector Graphics</h2>
                 <span class="badge bg-success">Vector Graphics</span>
@@ -501,7 +503,7 @@
             <div class="theory-box mb-4">
                 <h5 class="fw-bold">Theory</h5>
                 <p class="mb-0">
-                    <code>&lt;svg&gt;</code> (Scalable Vector Graphics) defines two-dimensional vector shapes in XML inside HTML using elements like <code>&lt;circle&gt;</code>, <code>&lt;rect&gt;</code>, and <code>&lt;line&gt;</code>. Vector graphics stay sharp at any zoom or screen resolution.
+                    <code>&lt;svg&gt;</code> defines scalable 2D vector shapes using elements like <code>&lt;rect&gt;</code>, <code>&lt;circle&gt;</code>, and <code>&lt;line&gt;</code>. Shapes remain crisp at any zoom level.
                 </p>
             </div>
             <div class="row g-4 mb-4">
@@ -525,8 +527,146 @@
             <div>
                 <h5 class="fw-bold">Explanation</h5>
                 <ul class="explain-list mb-0">
-                    <li><code>viewBox</code> sets the internal coordinate system, while <code>width</code> and <code>height</code> control display size.</li>
-                    <li><code>&lt;rect&gt;</code> draws rectangles (with optional corner radius <code>rx</code>) and <code>&lt;circle&gt;</code> draws circles using center coordinates (<code>cx</code>, <code>cy</code>) and radius <code>r</code>.</li>
+                    <li><code>viewBox</code> sets the coordinate space; <code>width</code> and <code>height</code> set rendered size.</li>
+                    <li><code>&lt;rect&gt;</code> and <code>&lt;circle&gt;</code> draw geometric shapes with fill colors.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 11. Fieldset, Radio, Checkbox & Datalist -->
+        <article id="t11" class="card-box mb-5">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+                <h2 class="fw-bold mb-0">11. &lt;fieldset&gt;, Radio Buttons, Checkboxes &amp; &lt;datalist&gt;</h2>
+                <span class="badge bg-info text-dark">Advanced Forms</span>
+            </div>
+            <div class="theory-box mb-4">
+                <h5 class="fw-bold">Theory</h5>
+                <p class="mb-0">
+                    <code>&lt;fieldset&gt;</code> with <code>&lt;legend&gt;</code> groups related form controls. Radio buttons (<code>type="radio"</code> with matching <code>name</code>) select one option from a group, checkboxes (<code>type="checkbox"</code>) toggle multiple choices independently, and <code>&lt;datalist&gt;</code> supplies autocomplete suggestions.
+                </p>
+            </div>
+            <div class="row g-4 mb-4">
+                <div class="col-lg-6">
+                    <h5 class="fw-bold">HTML Code</h5>
+                    <pre class="code-view"><code>&lt;fieldset&gt;
+  &lt;legend&gt;Mode &amp;amp; Stack&lt;/legend&gt;
+  &lt;label&gt;&lt;input type="radio" name="mode" checked&gt; Lab&lt;/label&gt;
+  &lt;label&gt;&lt;input type="radio" name="mode"&gt; Project&lt;/label&gt;
+  &lt;label&gt;&lt;input type="checkbox" checked&gt; HTML5&lt;/label&gt;
+  &lt;input list="langs" placeholder="Language"&gt;
+  &lt;datalist id="langs"&gt;
+    &lt;option value="HTML"&gt;&lt;option value="CSS"&gt;&lt;option value="C"&gt;
+  &lt;/datalist&gt;
+&lt;/fieldset&gt;</code></pre>
+                </div>
+                <div class="col-lg-6">
+                    <h5 class="fw-bold">Browser Output</h5>
+                    <div class="output-box h-100">
+                        <fieldset class="border p-3 rounded">
+                            <legend class="float-none w-auto px-2 small fw-bold">Mode &amp; Stack</legend>
+                            <div class="d-flex flex-wrap gap-3 align-items-center">
+                                <label class="small"><input type="radio" name="demoMode" checked> Lab</label>
+                                <label class="small"><input type="radio" name="demoMode"> Project</label>
+                                <label class="small"><input type="checkbox" checked> HTML5</label>
+                                <input list="demoLangs" class="form-control form-control-sm" style="max-width:140px;" placeholder="Language">
+                                <datalist id="demoLangs">
+                                    <option value="HTML">
+                                    <option value="CSS">
+                                    <option value="C">
+                                </datalist>
+                            </div>
+                        </fieldset>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h5 class="fw-bold">Explanation</h5>
+                <ul class="explain-list mb-0">
+                    <li>Sharing the same <code>name</code> on <code>type="radio"</code> ensures mutual exclusion within that group.</li>
+                    <li><code>type="checkbox"</code> allows independent on/off selection; <code>&lt;datalist&gt;</code> offers input suggestions.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 12. Page Layout Semantics -->
+        <article id="t12" class="card-box mb-5">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+                <h2 class="fw-bold mb-0">12. Page Layout Semantics (&lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;aside&gt;, &lt;footer&gt;)</h2>
+                <span class="badge bg-primary">Layout Structure</span>
+            </div>
+            <div class="theory-box mb-4">
+                <h5 class="fw-bold">Theory</h5>
+                <p class="mb-0">
+                    Semantic landmark tags define major page regions: <code>&lt;header&gt;</code> for top introductory content, <code>&lt;nav&gt;</code> for navigation links, <code>&lt;main&gt;</code> for primary unique content (one per page), <code>&lt;aside&gt;</code> for tangentially related side content, and <code>&lt;footer&gt;</code> for closing info.
+                </p>
+            </div>
+            <div class="row g-4 mb-4">
+                <div class="col-lg-6">
+                    <h5 class="fw-bold">HTML Code</h5>
+                    <pre class="code-view"><code>&lt;header&gt;Site Header&lt;/header&gt;
+&lt;nav&gt;&lt;a href="#top"&gt;Home&lt;/a&gt;&lt;/nav&gt;
+&lt;main&gt;Main Content&lt;/main&gt;
+&lt;aside&gt;Related Sidebar&lt;/aside&gt;
+&lt;footer&gt;Site Footer&lt;/footer&gt;</code></pre>
+                </div>
+                <div class="col-lg-6">
+                    <h5 class="fw-bold">Browser Output</h5>
+                    <div class="output-box h-100 small">
+                        <div class="p-2 mb-1 bg-dark text-white rounded"><code>&lt;header&gt;</code> Site Header</div>
+                        <div class="p-2 mb-1 bg-secondary text-white rounded"><code>&lt;nav&gt;</code> Home | Guide</div>
+                        <div class="row g-1 mb-1">
+                            <div class="col-8"><div class="p-2 bg-light border rounded"><code>&lt;main&gt;</code> Main Content</div></div>
+                            <div class="col-4"><div class="p-2 bg-light border rounded"><code>&lt;aside&gt;</code> Sidebar</div></div>
+                        </div>
+                        <div class="p-2 bg-dark text-white rounded"><code>&lt;footer&gt;</code> Site Footer</div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h5 class="fw-bold">Explanation</h5>
+                <ul class="explain-list mb-0">
+                    <li><code>&lt;main&gt;</code> holds the central content of the document and should not repeat across pages like header/footer.</li>
+                    <li><code>&lt;aside&gt;</code> holds complementary notes, callouts, or sidebars.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 13. HTML5 Canvas -->
+        <article id="t13" class="card-box">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+                <h2 class="fw-bold mb-0">13. HTML5 &lt;canvas&gt; Bitmap Drawing Surface</h2>
+                <span class="badge bg-success">Canvas API</span>
+            </div>
+            <div class="theory-box mb-4">
+                <h5 class="fw-bold">Theory</h5>
+                <p class="mb-0">
+                    <code>&lt;canvas&gt;</code> provides a scriptable bitmap drawing area in HTML5. JavaScript accesses its 2D rendering context (<code>getContext("2d")</code>) to draw rectangles, paths, text, or animations pixel-by-pixel.
+                </p>
+            </div>
+            <div class="row g-4 mb-4">
+                <div class="col-lg-6">
+                    <h5 class="fw-bold">HTML Code</h5>
+                    <pre class="code-view"><code>&lt;canvas id="demoCanvas" width="180" height="75"&gt;&lt;/canvas&gt;
+&lt;script&gt;
+  const ctx = document.getElementById("demoCanvas").getContext("2d");
+  ctx.fillStyle = "#2563eb";
+  ctx.fillRect(10, 15, 70, 45);
+  ctx.fillStyle = "#0f172a";
+  ctx.fillText("Canvas 2D", 92, 42);
+&lt;/script&gt;</code></pre>
+                </div>
+                <div class="col-lg-6">
+                    <h5 class="fw-bold">Browser Output</h5>
+                    <div class="output-box h-100">
+                        <canvas id="guideCanvas" width="220" height="75" class="border rounded"></canvas>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h5 class="fw-bold">Explanation</h5>
+                <ul class="explain-list mb-0">
+                    <li><code>&lt;canvas&gt;</code> itself is a container; JavaScript draws shapes and text onto its 2D context.</li>
+                    <li>Unlike SVG (which keeps vector shapes in the DOM), canvas draws directly onto a bitmap surface.</li>
                 </ul>
             </div>
         </article>
@@ -537,5 +677,16 @@
     </footer>
 
     <script src="script.js"></script>
+    <script>
+        const cEl = document.getElementById("guideCanvas");
+        if (cEl && cEl.getContext) {
+            const ctx = cEl.getContext("2d");
+            ctx.fillStyle = "#2563eb";
+            ctx.fillRect(10, 15, 70, 45);
+            ctx.fillStyle = "#0f172a";
+            ctx.font = "bold 14px Arial";
+            ctx.fillText("Canvas 2D", 92, 42);
+        }
+    </script>
 </body>
 </html>
